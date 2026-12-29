@@ -1,0 +1,3 @@
+packages: hega-sm83 hega-gb hello
+active-repositories: :none
+optimization: False

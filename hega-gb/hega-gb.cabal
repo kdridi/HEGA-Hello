@@ -1,0 +1,10 @@
+cabal-version: 3.0
+name: hega-gb
+version: 0.1.0.0
+
+library
+  hs-source-dirs: src
+  exposed-modules: GameBoy
+  build-depends: base >= 4.14 && < 5, bytestring, hega-sm83
+  default-language: Haskell2010
+  ghc-options: -Wall
